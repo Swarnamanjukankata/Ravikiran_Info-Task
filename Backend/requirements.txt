@@ -1,0 +1,9 @@
+Flask
+Flask-SQLAlchemy
+Flask-JWT-Extended
+marshmallow
+python-dotenv
+mysql-connector-python
+werkzeug
+flask-cors
+openai
